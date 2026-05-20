@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bootcamp Cafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&family=Exo+2:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="preloader" id="preloader">
+    <div class="energy-line">
+      <div class="energy-fill"></div>
+    </div>
+    <div class="preloader-sub">Initializing Cyber Systems...</div>
+  </div>
+  <div class="cursor" id="customCursor"></div>
+
+  <div class="page-glow"></div>
+  <div class="ambient-grid"></div>
+  <div class="mind-smoke"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="brand">
+      <span class="brand-mark">BC</span>
+      <div>
+        <h1>Bootcamp Cafe</h1>
+        <p>India's premier esports lounge</p>
+      </div>
+    </div>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#zones">Gaming Zones</a>
+      <a href="#membership">Membership</a>
+      <a href="#tournaments">Tournaments</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h2 class="hero-slogan">Where Legends Respawn</h2>
+        <p class="eyebrow">Next-gen Gaming Cafe</p>
+        <div class="hero-system">
+          <div class="system-alert">WARNING!!!</div>
+          <div class="system-label">MATCHMAKING BEGINS</div>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#zones">Start Gaming</a>
+          <a class="btn btn-secondary" href="#contact">Book Your PC</a>
+          <a class="btn btn-tertiary" href="#gallery">Explore Arena</a>
+        </div>
+        <p class="hero-subnote">Gear up fast — seats fill up and the arena waits for no one.</p>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-head">
+        <p class="section-label">About</p>
+        <h2>India's Premier Gaming Cafe</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy" data-aos="fade-up">
+          <p>Bootcamp Cafe brings the future of esports to Mumbai with RTX-powered rigs, low-latency internet, VR immersion rooms, and premium food lounges designed for gamers.</p>
+          <ul>
+            <li>240Hz tournament-grade monitors</li>
+            <li>1 Gbps fiber internet</li>
+            <li>Console lounges & VR arenas</li>
+            <li>24/7 gaming experience</li>
+          </ul>
+        </div>
+        <div class="counters" data-aos="fade-left">
+          <div class="counter-card"><span class="count" data-target="100">0</span>+<p>Gaming Stations</p></div>
+          <div class="counter-card"><span class="count" data-target="240">0</span>Hz<p>Monitors</p></div>
+          <div class="counter-card"><span class="count" data-target="1">0</span>Gbps<p>Internet</p></div>
+          <div class="counter-card"><span class="count" data-target="24">0</span>/7<p>Gaming</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section zones" id="zones">
+      <div class="section-head">
+        <p class="section-label">Gaming Zones</p>
+        <h2>Enter the Arena</h2>
+      </div>
+      <div class="zone-grid">
+        <article class="zone-card" data-aos="zoom-in" style="--delay:0.1s;">
+          <div class="zone-media pc-arena"></div>
+          <div class="zone-copy"><h3>PC Arena</h3><p>RTX rigs with custom cooling, racing peripherals, and immersive mounts.</p><a class="mini-btn" href="#contact">Learn More</a></div>
+        </article>
+        <article class="zone-card" data-aos="zoom-in" style="--delay:0.2s;">
+          <div class="zone-media console-zone"></div>
+          <div class="zone-copy"><h3>Console Zone</h3><p>Next-gen consoles, premium headsets, and lounge-style battle rooms.</p><a class="mini-btn" href="#contact">Learn More</a></div>
+        </article>
+        <article class="zone-card" data-aos="zoom-in" style="--delay:0.3s;">
+          <div class="zone-media vr-experience"></div>
+          <div class="zone-copy"><h3>VR Experience</h3><p>Immersive VR worlds with motion rigs, pulse lighting, and expert guides.</p><a class="mini-btn" href="#contact">Learn More</a></div>
+        </article>
+        <article class="zone-card" data-aos="zoom-in" style="--delay:0.4s;">
+          <div class="zone-media streaming-booth"></div>
+          <div class="zone-copy"><h3>Streaming Booths</h3><p>Broadcast-ready setups with green screen, capture gear, and high-speed upload.</p><a class="mini-btn" href="#contact">Learn More</a></div>
+        </article>
+        <article class="zone-card" data-aos="zoom-in" style="--delay:0.5s;">
+          <div class="zone-media tournament-stage"></div>
+          <div class="zone-copy"><h3>Tournament Stage</h3><p>Competitive arenas with spectator lighting, scoreboard panels, and team lanes.</p><a class="mini-btn" href="#contact">Learn More</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section membership" id="membership">
+      <div class="section-head">
+        <p class="section-label">Membership</p>
+        <h2>Pick Your Battle Pass</h2>
+      </div>
+      <div class="pricing-grid">
+        <article class="pricing-card" data-aos="fade-up" data-aos-delay="100">
+          <span class="badge">Rookie Pass</span>
+          <h3>₹999</h3>
+          <p>12 hours monthly | Basic queue access | Snacks discount</p>
+          <ul>
+            <li>10 hours gaming</li>
+            <li>1 tournament entry</li>
+            <li>5% cafe discount</li>
+          </ul>
+          <a class="mini-btn" href="#contact">Choose Plan</a>
+        </article>
+        <article class="pricing-card featured" data-aos="fade-up" data-aos-delay="200">
+          <span class="badge">Pro Gamer</span>
+          <h3>₹1999</h3>
+          <p>24 hours monthly | Priority booking | Tournament priority</p>
+          <ul>
+            <li>20 hours gaming</li>
+            <li>2 premium entries</li>
+            <li>10% cafe discount</li>
+          </ul>
+          <a class="mini-btn" href="#contact">Choose Plan</a>
+        </article>
+        <article class="pricing-card" data-aos="fade-up" data-aos-delay="300">
+          <span class="badge">Legend Elite</span>
+          <h3>₹3499</h3>
+          <p>Unlimited monthly access | VIP queue | Exclusive combo offers</p>
+          <ul>
+            <li>Unlimited gaming</li>
+            <li>VIP tournament entry</li>
+            <li>15% cafe discount</li>
+          </ul>
+          <a class="mini-btn" href="#contact">Choose Plan</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section menu" id="menu">
+      <div class="section-head">
+        <p class="section-label">Cafe Menu</p>
+        <h2>Fuel Your Session</h2>
+      </div>
+      <div class="menu-grid">
+        <article class="menu-card" data-aos="fade-right">
+          <div class="menu-thumb drink"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80" alt="Nitro Cold Brew"></div>
+          <h3>Nitro Cold Brew</h3>
+          <p>Chilled espresso infusion with a charged energy boost.</p>
+          <span>₹220</span>
+        </article>
+        <article class="menu-card" data-aos="fade-left">
+          <div class="menu-thumb shot"><img src="https://images.unsplash.com/photo-1510627498534-cf7e9002facc?auto=format&fit=crop&w=800&q=80" alt="Gamer Energy Shot"></div>
+          <h3>Gamer Energy Shot</h3>
+          <p>A quick hit of focus with zesty citrus and vitamin power.</p>
+          <span>₹150</span>
+        </article>
+        <article class="menu-card" data-aos="fade-right">
+          <div class="menu-thumb wrap"><img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=800&q=80" alt="Paneer Tikka Wrap"></div>
+          <h3>Paneer Tikka Wrap</h3>
+          <p>Spicy grilled paneer, crisp veggies, and saffron sauce.</p>
+          <span>₹320</span>
+        </article>
+        <article class="menu-card" data-aos="fade-left">
+          <div class="menu-thumb fries"><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80" alt="Masala Fries"></div>
+          <h3>Masala Fries</h3>
+          <p>Crispy fries tossed with aromatic spices and cheese dust.</p>
+          <span>₹190</span>
+        </article>
+        <article class="menu-card" data-aos="fade-up">
+          <div class="menu-thumb pav"><img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=800&q=80" alt="Mumbai Vada Pav"></div>
+          <h3>Mumbai Vada Pav</h3>
+          <p>The ultimate street snack with fiery chutney and crunch.</p>
+          <span>₹140</span>
+        </article>
+        <article class="menu-card" data-aos="fade-right">
+          <div class="menu-thumb burger"><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80" alt="Gaming Burger"></div>
+          <h3>Gaming Burger</h3>
+          <p>Juicy patty with cheese, bacon, and special sauce for epic wins.</p>
+          <span>₹380</span>
+        </article>
+        <article class="menu-card" data-aos="fade-left">
+          <div class="menu-thumb pizza"><img src="https://images.unsplash.com/photo-1601924638867-3ec8c1e8ad08?auto=format&fit=crop&w=800&q=80" alt="Cyber Pizza"></div>
+          <h3>Cyber Pizza</h3>
+          <p>Loaded with pepperoni, mushrooms, and glowing cheese topping.</p>
+          <span>₹450</span>
+        </article>
+        <article class="menu-card" data-aos="fade-right">
+          <div class="menu-thumb smoothie"><img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=800&q=80" alt="Energy Smoothie"></div>
+          <h3>Energy Smoothie</h3>
+          <p>Berry blast with protein boost and natural caffeine kick.</p>
+          <span>₹250</span>
+        </article>
+        <article class="menu-card" data-aos="fade-left">
+          <div class="menu-thumb bowl"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80" alt="Power Bowl"></div>
+          <h3>Power Bowl</h3>
+          <p>Quinoa, grilled chicken, veggies, and tahini dressing.</p>
+          <span>₹320</span>
+        </article>
+        <article class="menu-card" data-aos="fade-up">
+          <div class="menu-thumb donut"><img src="https://images.unsplash.com/photo-1505253218252-593d67306b79?auto=format&fit=crop&w=800&q=80" alt="Digital Donut"></div>
+          <h3>Digital Donut</h3>
+          <p>Glazed donut with sprinkles and a side of gaming fuel.</p>
+          <span>₹180</span>
+        </article>
+        <article class="menu-card" data-aos="fade-right">
+          <div class="menu-thumb nachos"><img src="https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?auto=format&fit=crop&w=800&q=80" alt="Neon Nachos"></div>
+          <h3>Neon Nachos</h3>
+          <p>Crispy chips with cheese, jalapeños, and salsa supreme.</p>
+          <span>₹290</span>
+        </article>
+        <article class="menu-card" data-aos="fade-left">
+          <div class="menu-thumb quesadilla"><img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=800&q=80" alt="Quantum Quesadilla"></div>
+          <h3>Quantum Quesadilla</h3>
+          <p>Cheese and veggie melt with spicy salsa and sour cream.</p>
+          <span>₹260</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section tournaments" id="tournaments">
+      <div class="section-head">
+        <p class="section-label">Tournaments</p>
+        <h2>Upcoming Battles</h2>
+      </div>
+      <div class="tournament-grid">
+        <article class="tournament-card" data-aos="flip-left">
+          <h3>Valorant Showdown</h3>
+          <p>Prize Pool ₹1,00,000 | 12 June</p>
+          <span>Register now</span>
+        </article>
+        <article class="tournament-card" data-aos="flip-left" data-aos-delay="100">
+          <h3>CS2 Clash</h3>
+          <p>Prize Pool ₹75,000 | 20 June</p>
+          <span>Team registration</span>
+        </article>
+        <article class="tournament-card" data-aos="flip-left" data-aos-delay="200">
+          <h3>Dota 2 Arena</h3>
+          <p>Prize Pool ₹1,50,000 | 28 June</p>
+          <span>Stage qualifiers</span>
+        </article>
+        <article class="tournament-card" data-aos="flip-left" data-aos-delay="300">
+          <h3>EA FC 26 League</h3>
+          <p>Prize Pool ₹50,000 | 5 July</p>
+          <span>Open squads</span>
+        </article>
+      </div>
+      <div class="countdown" data-aos="fade-up">
+        <p>Next showdown starts in</p>
+        <div class="countdown-timer" id="countdownTimer">
+          <div><strong id="days">00</strong><span>Days</span></div>
+          <div><strong id="hours">00</strong><span>Hours</span></div>
+          <div><strong id="minutes">00</strong><span>Minutes</span></div>
+          <div><strong id="seconds">00</strong><span>Seconds</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery" id="gallery">
+      <div class="section-head">
+        <p class="section-label">Gallery</p>
+        <h2>Visual Ops</h2>
+      </div>
+      <div class="gallery-grid" data-aos="fade-up">
+        <div class="gallery-item"></div>
+        <div class="gallery-item"></div>
+        <div class="gallery-item"></div>
+        <div class="gallery-item"></div>
+        <div class="gallery-item"></div>
+        <div class="gallery-item"></div>
+      </div>
+    </section>
+
+    <section class="section testimonials" id="testimonials">
+      <div class="section-head">
+        <p class="section-label">Testimonials</p>
+        <h2>Player Reviews</h2>
+      </div>
+      <div class="testimonials-grid">
+        <article class="testimonial-card">
+          <p>"Bootcamp Cafe is my go-to arena — the rigs and ambiance are unmatched."</p>
+          <h4>Neha</h4>
+          <span>★★★★★</span>
+        </article>
+        <article class="testimonial-card">
+          <p>"Fastest internet, premium seating, and the tournaments are always epic."</p>
+          <h4>Rohan</h4>
+          <span>★★★★★</span>
+        </article>
+        <article class="testimonial-card">
+          <p>"Perfect for late-night sessions. The neon atmosphere keeps me locked in."</p>
+          <h4>Aarav</h4>
+          <span>★★★★★</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="section-head">
+        <p class="section-label">Contact</p>
+        <h2>Book Your Station</h2>
+      </div>
+      <div class="contact-grid">
+        <form class="contact-form" data-aos="fade-right">
+          <label><span>Name</span><input type="text" placeholder="Your name" /></label>
+          <label><span>Email</span><input type="email" placeholder="you@example.com" /></label>
+          <label><span>Phone</span><input type="tel" placeholder="+91 98765 43210" /></label>
+          <label><span>Message</span><textarea placeholder="Reserve a booth, ask about tournaments..."></textarea></label>
+          <button class="btn btn-primary">Send Request</button>
+        </form>
+        <div class="contact-info" data-aos="fade-left">
+          <div class="info-block"><h3>Phone</h3><p>+91 98765 43210</p></div>
+          <div class="info-block"><h3>Email</h3><p>hello@bootcampcafe.in</p></div>
+          <div class="info-block"><h3>Hours</h3><p>Open 24/7 for pro gamers</p></div>
+          <div class="info-block"><h3>Location</h3><p>Mumbai, India</p></div>
+          <div class="map-frame">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241235.0874146809!2d72.77513916744387!3d19.08219783963385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b63b2e79f281%3A0x498bca902737e580!2sMumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <h3>Bootcamp Cafe</h3>
+        <p>Next-gen arena for gamers, streamers, and esports champions.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#zones">Gaming Zones</a>
+        <a href="#membership">Membership</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div>
+        <h4>Newsletter</h4>
+        <p>Get arena drops, event alerts, and VIP offers.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email" />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <div class="socials">
+          <a href="#">Discord</a>
+          <a href="#">Instagram</a>
+          <a href="#">YouTube</a>
+        </div>
+      </div>
+    </div>
+    <p class="copyright">© 2026 Bootcamp Cafe. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
